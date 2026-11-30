@@ -377,10 +377,10 @@
               "title": "整数提升与通常算术转换",
               "path": "cpp/ch01/28.md",
               "order": 28,
-              "wordCount": 1341,
-              "readTime": 4,
+              "wordCount": 1908,
+              "readTime": 5,
               "date": "2026-06-24",
-              "updated": "2026-06-24"
+              "updated": "2026-11-30"
             },
             {
               "title": "ADL（参数依赖查找 / Koenig 查找）",
