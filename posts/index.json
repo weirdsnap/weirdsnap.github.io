@@ -986,10 +986,10 @@
               "title": "隐式转换序列的比较规则",
               "path": "cpp/ch04/04.md",
               "order": 4,
-              "wordCount": 422,
+              "wordCount": 488,
               "readTime": 1,
               "date": "2026-06-05",
-              "updated": "2026-11-27"
+              "updated": "2026-12-08"
             },
             {
               "title": "模板全特化 vs 主模板",
