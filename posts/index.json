@@ -239,6 +239,15 @@
               "updated": "2026-11-05"
             },
             {
+              "title": "const 总览：对象、成员函数与顶层/底层限定",
+              "path": "cpp/ch01/09.md",
+              "order": 9,
+              "wordCount": 1509,
+              "readTime": 4,
+              "date": "2026-12-07",
+              "updated": "2026-12-07"
+            },
+            {
               "title": "引用的临时对象与生命周期延长",
               "path": "cpp/ch01/10.md",
               "order": 10,
@@ -278,10 +287,10 @@
               "title": "Lambda 捕获：值、引用、this 和陷阱",
               "path": "cpp/ch01/17.md",
               "order": 17,
-              "wordCount": 2735,
+              "wordCount": 2744,
               "readTime": 7,
               "date": "2026-06-05",
-              "updated": "2026-08-03"
+              "updated": "2026-12-07"
             },
             {
               "title": "函数参数求值顺序未指定",
@@ -500,13 +509,13 @@
               "updated": "2026-11-27"
             },
             {
-              "title": "转换函数的 const 正确性",
+              "title": "转换函数的 const 限定",
               "path": "cpp/ch01/42.md",
               "order": 42,
-              "wordCount": 457,
+              "wordCount": 503,
               "readTime": 1,
               "date": "2026-06-15",
-              "updated": "2026-11-27"
+              "updated": "2026-12-07"
             },
             {
               "title": "转换函数重载的二义性",
