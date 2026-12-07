@@ -646,10 +646,10 @@
               "title": "多重继承下的 vtable 布局",
               "path": "cpp/ch02/14.md",
               "order": 14,
-              "wordCount": 911,
+              "wordCount": 964,
               "readTime": 3,
               "date": "2026-06-24",
-              "updated": "2026-11-27"
+              "updated": "2026-12-07"
             },
             {
               "title": "this 指针调整（Thunk）",
@@ -722,6 +722,15 @@
               "readTime": 1,
               "date": "2026-06-05",
               "updated": "2026-11-24"
+            },
+            {
+              "title": "对象布局：成员顺序、对齐与基类子对象",
+              "path": "cpp/ch02/23.md",
+              "order": 23,
+              "wordCount": 1860,
+              "readTime": 6,
+              "date": "2026-12-07",
+              "updated": "2026-12-07"
             },
             {
               "title": "NVI 惯用法",
