@@ -242,7 +242,7 @@
               "title": "const 总览：对象、成员函数与顶层/底层限定",
               "path": "cpp/ch01/09.md",
               "order": 9,
-              "wordCount": 1509,
+              "wordCount": 1521,
               "readTime": 4,
               "date": "2026-12-07",
               "updated": "2026-12-07"
@@ -512,7 +512,7 @@
               "title": "转换函数的 const 限定",
               "path": "cpp/ch01/42.md",
               "order": 42,
-              "wordCount": 687,
+              "wordCount": 706,
               "readTime": 2,
               "date": "2026-06-15",
               "updated": "2026-12-07"
@@ -856,6 +856,15 @@
               "readTime": 2,
               "date": "2026-06-05",
               "updated": "2026-11-27"
+            },
+            {
+              "title": "成员函数的引用限定（ref-qualifier）",
+              "path": "cpp/ch03/10.md",
+              "order": 10,
+              "wordCount": 1062,
+              "readTime": 3,
+              "date": "2026-12-07",
+              "updated": "2026-12-07"
             },
             {
               "title": "RAII 代理模式（栈管理堆资源）",
