@@ -1228,8 +1228,8 @@
               "title": "lock_guard",
               "path": "cpp/ch06/02.md",
               "order": 2,
-              "wordCount": 183,
-              "readTime": 1,
+              "wordCount": 632,
+              "readTime": 2,
               "date": "2026-06-05",
               "updated": "2026-12-08"
             },
@@ -1237,10 +1237,10 @@
               "title": "unique_lock",
               "path": "cpp/ch06/03.md",
               "order": 3,
-              "wordCount": 201,
-              "readTime": 1,
+              "wordCount": 705,
+              "readTime": 2,
               "date": "2026-06-05",
-              "updated": "2026-11-05"
+              "updated": "2026-12-08"
             },
             {
               "title": "三者选择策略",
