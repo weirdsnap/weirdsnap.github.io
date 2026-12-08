@@ -1228,10 +1228,10 @@
               "title": "lock_guard",
               "path": "cpp/ch06/02.md",
               "order": 2,
-              "wordCount": 171,
+              "wordCount": 183,
               "readTime": 1,
               "date": "2026-06-05",
-              "updated": "2026-11-05"
+              "updated": "2026-12-08"
             },
             {
               "title": "unique_lock",
@@ -1246,10 +1246,10 @@
               "title": "三者选择策略",
               "path": "cpp/ch06/04.md",
               "order": 4,
-              "wordCount": 100,
+              "wordCount": 111,
               "readTime": 1,
               "date": "2026-06-05",
-              "updated": "2026-11-05"
+              "updated": "2026-12-08"
             },
             {
               "title": "std::atomic",
@@ -1322,6 +1322,15 @@
               "readTime": 5,
               "date": "2026-11-25",
               "updated": "2026-11-25"
+            },
+            {
+              "title": "多把锁的死锁与避免",
+              "path": "cpp/ch06/13.md",
+              "order": 13,
+              "wordCount": 885,
+              "readTime": 3,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
             }
           ]
         },
