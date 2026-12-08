@@ -1264,10 +1264,10 @@
               "title": "std::atomic 内存序",
               "path": "cpp/ch06/06.md",
               "order": 6,
-              "wordCount": 1160,
-              "readTime": 3,
+              "wordCount": 1254,
+              "readTime": 4,
               "date": "2026-06-05",
-              "updated": "2026-11-24"
+              "updated": "2026-12-08"
             },
             {
               "title": "数据竞争（基础）",
