@@ -1264,7 +1264,7 @@
               "title": "std::atomic 内存序",
               "path": "cpp/ch06/06.md",
               "order": 6,
-              "wordCount": 1254,
+              "wordCount": 1311,
               "readTime": 4,
               "date": "2026-06-05",
               "updated": "2026-12-08"
@@ -1276,7 +1276,7 @@
               "wordCount": 297,
               "readTime": 1,
               "date": "2026-06-05",
-              "updated": "2026-11-05"
+              "updated": "2026-12-08"
             },
             {
               "title": "std::thread 与 std::jthread",
@@ -1328,6 +1328,33 @@
               "path": "cpp/ch06/13.md",
               "order": 13,
               "wordCount": 885,
+              "readTime": 3,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
+            {
+              "title": "happens-before 与 synchronizes-with",
+              "path": "cpp/ch06/14.md",
+              "order": 14,
+              "wordCount": 668,
+              "readTime": 2,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
+            {
+              "title": "重排的三个来源：编译器、CPU、缓存",
+              "path": "cpp/ch06/15.md",
+              "order": 15,
+              "wordCount": 945,
+              "readTime": 3,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
+            {
+              "title": "双重检查锁定（DCLP）",
+              "path": "cpp/ch06/16.md",
+              "order": 16,
+              "wordCount": 858,
               "readTime": 3,
               "date": "2026-12-08",
               "updated": "2026-12-08"
