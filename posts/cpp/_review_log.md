@@ -63,6 +63,14 @@
 
 复查：R2 半（详见复查表 R2 行）。
 
+#### Q3 relaxed 内存序护不住普通变量 —— 半
+
+`atomic<bool> ready`（relaxed）+ 普通 `int data`：t1 写 data 再 store，t2 等 ready 为 true 后读 data。可能打印什么、怎么定性、为什么护不住、最少改哪里。
+
+- 我的答案：CPU 可能重排其他操作；ready 是原子但 data 不是；relaxed 只保证 ready 本身。
+- 判：半。第 2 问方向对（relaxed 只管 ready 自身），但两层没答到：① 定性是数据竞争 → UB——data 的写和读没有 happens-before 连接，"可能打印什么"的答案是任何结果都合法，包括恰好 42（实测 gcc/clang 各 12 次全打 42，UB 不保证出错）；② 修法没答：store 改 release、load 改 acquire，synchronizes-with 补上 happens-before，data 写对读可见，保证打印 42。补充第 2 问的完整说法：重排不只是 CPU，编译器也能把 `data=42` 排到 store 后面，多核 store buffer 还能让新值延迟可见。
+- 文章：ch06/05、ch06/06（当次发现 ch06/06 开头反例的硬错误：默认 seq_cst 下例子是良定义的，已改成显式 relaxed 并补 UB 定性）。
+
 #### Q2 双 mutex 加锁顺序与死锁 —— 半
 
 t1 按 m1→m2、t2 按 m2→m1 加锁：什么问题、是不是 UB、是否每次发作、C++17 与经典修法。
