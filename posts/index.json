@@ -535,6 +535,15 @@
           "type": "list",
           "articles": [
             {
+              "title": "对象模型与多态机制：章节导览",
+              "path": "cpp/ch02/00.md",
+              "order": 0,
+              "wordCount": 525,
+              "readTime": 2,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
+            {
               "title": "C++ 运行时多态概述",
               "path": "cpp/ch02/01.md",
               "order": 1,
@@ -777,6 +786,15 @@
           "type": "list",
           "articles": [
             {
+              "title": "内存管理与资源安全：章节导览",
+              "path": "cpp/ch03/00.md",
+              "order": 0,
+              "wordCount": 525,
+              "readTime": 2,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
+            {
               "title": "new/delete vs malloc/free",
               "path": "cpp/ch03/01.md",
               "order": 1,
@@ -955,6 +973,15 @@
           "order": 4,
           "type": "list",
           "articles": [
+            {
+              "title": "模板与泛型编程：章节导览",
+              "path": "cpp/ch04/00.md",
+              "order": 0,
+              "wordCount": 527,
+              "readTime": 2,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
             {
               "title": "模板参数推导（int vs const int）",
               "path": "cpp/ch04/01.md",
@@ -1180,6 +1207,15 @@
           "type": "list",
           "articles": [
             {
+              "title": "并发与内存模型：章节导览",
+              "path": "cpp/ch06/00.md",
+              "order": 0,
+              "wordCount": 553,
+              "readTime": 2,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
+            {
               "title": "mutex",
               "path": "cpp/ch06/01.md",
               "order": 1,
@@ -1295,6 +1331,15 @@
           "order": 6,
           "type": "list",
           "articles": [
+            {
+              "title": "标准库与工程实践：章节导览",
+              "path": "cpp/ch07/00.md",
+              "order": 0,
+              "wordCount": 495,
+              "readTime": 2,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
             {
               "title": "printf 家族类型不安全",
               "path": "cpp/ch07/01.md",
@@ -1637,6 +1682,15 @@
           "type": "list",
           "articles": [
             {
+              "title": "异常安全与未定义行为：章节导览",
+              "path": "cpp/ch08/00.md",
+              "order": 0,
+              "wordCount": 472,
+              "readTime": 2,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
+            {
               "title": "noexcept",
               "path": "cpp/ch08/01.md",
               "order": 1,
@@ -1708,6 +1762,15 @@
           "type": "list",
           "articles": [
             {
+              "title": "编译期元编程与深层机制：章节导览",
+              "path": "cpp/ch09/00.md",
+              "order": 0,
+              "wordCount": 448,
+              "readTime": 1,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
+            {
               "title": "拷贝并交换惯用法（Copy-and-Swap）",
               "path": "cpp/ch09/01.md",
               "order": 1,
@@ -1778,6 +1841,15 @@
           "order": 9,
           "type": "list",
           "articles": [
+            {
+              "title": "杂项与陷阱：章节导览",
+              "path": "cpp/ch10/00.md",
+              "order": 0,
+              "wordCount": 317,
+              "readTime": 1,
+              "date": "2026-12-08",
+              "updated": "2026-12-08"
+            },
             {
               "title": "用户自定义字面量（UDL）",
               "path": "cpp/ch10/01.md",
