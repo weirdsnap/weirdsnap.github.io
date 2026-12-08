@@ -215,10 +215,10 @@
               "title": "auto / decltype / decltype(auto)",
               "path": "cpp/ch01/06.md",
               "order": 6,
-              "wordCount": 1631,
+              "wordCount": 1597,
               "readTime": 4,
               "date": "2026-06-05",
-              "updated": "2026-07-24"
+              "updated": "2026-12-08"
             },
             {
               "title": "表达式中的类型退化（Type Decay）",
@@ -242,10 +242,10 @@
               "title": "const 总览：对象、成员函数与顶层/底层限定",
               "path": "cpp/ch01/09.md",
               "order": 9,
-              "wordCount": 1521,
+              "wordCount": 1516,
               "readTime": 4,
               "date": "2026-12-07",
-              "updated": "2026-12-07"
+              "updated": "2026-12-08"
             },
             {
               "title": "引用的临时对象与生命周期延长",
@@ -254,7 +254,7 @@
               "wordCount": 1661,
               "readTime": 5,
               "date": "2026-06-05",
-              "updated": "2026-11-27"
+              "updated": "2026-12-08"
             },
             {
               "title": "`const` vs `constexpr`",
@@ -287,10 +287,10 @@
               "title": "Lambda 捕获：值、引用、this 和陷阱",
               "path": "cpp/ch01/17.md",
               "order": 17,
-              "wordCount": 2744,
+              "wordCount": 2740,
               "readTime": 7,
               "date": "2026-06-05",
-              "updated": "2026-12-07"
+              "updated": "2026-12-08"
             },
             {
               "title": "函数参数求值顺序未指定",
@@ -565,10 +565,10 @@
               "title": "override 与虚函数重写",
               "path": "cpp/ch02/03.md",
               "order": 3,
-              "wordCount": 1102,
+              "wordCount": 1101,
               "readTime": 3,
               "date": "2026-06-05",
-              "updated": "2026-11-27"
+              "updated": "2026-12-08"
             },
             {
               "title": "名字查找的\"找到即停\"",
@@ -640,7 +640,7 @@
               "wordCount": 171,
               "readTime": 1,
               "date": "2026-06-05",
-              "updated": "2026-11-27"
+              "updated": "2026-12-08"
             },
             {
               "title": "虚函数内联的去虚拟化",
@@ -745,10 +745,10 @@
               "title": "对象布局：成员顺序、对齐与基类子对象",
               "path": "cpp/ch02/23.md",
               "order": 23,
-              "wordCount": 2062,
+              "wordCount": 2058,
               "readTime": 6,
               "date": "2026-12-07",
-              "updated": "2026-12-07"
+              "updated": "2026-12-08"
             },
             {
               "title": "NVI 惯用法",
@@ -789,7 +789,7 @@
               "title": "内存管理与资源安全：章节导览",
               "path": "cpp/ch03/00.md",
               "order": 0,
-              "wordCount": 517,
+              "wordCount": 516,
               "readTime": 2,
               "date": "2026-12-08",
               "updated": "2026-12-08"
@@ -870,10 +870,10 @@
               "title": "返回值优化：RVO、NRVO 与 prvalue 零拷贝",
               "path": "cpp/ch03/09.md",
               "order": 9,
-              "wordCount": 565,
+              "wordCount": 562,
               "readTime": 2,
               "date": "2026-06-05",
-              "updated": "2026-11-27"
+              "updated": "2026-12-08"
             },
             {
               "title": "成员函数的引用限定（ref-qualifier）",
@@ -924,10 +924,10 @@
               "title": "模板实例化延迟",
               "path": "cpp/ch03/15.md",
               "order": 15,
-              "wordCount": 299,
+              "wordCount": 295,
               "readTime": 1,
               "date": "2026-06-05",
-              "updated": "2026-11-05"
+              "updated": "2026-12-08"
             },
             {
               "title": "`delete[]` 的数组析构顺序",
@@ -1004,7 +1004,7 @@
               "title": "重载决议的工作流程",
               "path": "cpp/ch04/03.md",
               "order": 3,
-              "wordCount": 1368,
+              "wordCount": 1359,
               "readTime": 4,
               "date": "2026-06-05",
               "updated": "2026-12-08"
@@ -1025,7 +1025,7 @@
               "wordCount": 181,
               "readTime": 1,
               "date": "2026-06-05",
-              "updated": "2026-11-05"
+              "updated": "2026-12-08"
             },
             {
               "title": "全特化 vs 偏特化",
@@ -1094,10 +1094,10 @@
               "title": "特化 vs 重载的优先级",
               "path": "cpp/ch04/13.md",
               "order": 13,
-              "wordCount": 462,
+              "wordCount": 457,
               "readTime": 1,
               "date": "2026-06-05",
-              "updated": "2026-11-27"
+              "updated": "2026-12-08"
             },
             {
               "title": "显式特化的语法伪装",
@@ -1166,10 +1166,10 @@
               "title": "if constexpr：编译期 if 与 IFNDR 陷阱",
               "path": "cpp/ch04/21.md",
               "order": 21,
-              "wordCount": 1262,
+              "wordCount": 1258,
               "readTime": 4,
               "date": "2026-06-05",
-              "updated": "2026-11-27"
+              "updated": "2026-12-08"
             },
             {
               "title": "部分显式指定模板参数与隐式转换",
@@ -1210,7 +1210,7 @@
               "title": "并发与内存模型：章节导览",
               "path": "cpp/ch06/00.md",
               "order": 0,
-              "wordCount": 557,
+              "wordCount": 696,
               "readTime": 2,
               "date": "2026-12-08",
               "updated": "2026-12-08"
@@ -1318,10 +1318,10 @@
               "title": "缓存行与伪共享",
               "path": "cpp/ch06/12.md",
               "order": 12,
-              "wordCount": 1683,
+              "wordCount": 1675,
               "readTime": 5,
               "date": "2026-11-25",
-              "updated": "2026-11-25"
+              "updated": "2026-12-08"
             },
             {
               "title": "多把锁的死锁与避免",
@@ -1644,7 +1644,7 @@
               "wordCount": 512,
               "readTime": 1,
               "date": "2026-07-22",
-              "updated": "2026-07-22"
+              "updated": "2026-12-08"
             },
             {
               "title": "二分查找：手动实现 vs STL",
@@ -1739,10 +1739,10 @@
               "title": "noexcept 工程实践",
               "path": "cpp/ch08/02.md",
               "order": 2,
-              "wordCount": 169,
+              "wordCount": 163,
               "readTime": 1,
               "date": "2026-06-05",
-              "updated": "2026-11-05"
+              "updated": "2026-12-08"
             },
             {
               "title": "析构函数抛出异常与栈展开",
@@ -1766,10 +1766,10 @@
               "title": "C++ 未定义行为（Undefined Behavior, UB）",
               "path": "cpp/ch08/05.md",
               "order": 5,
-              "wordCount": 1346,
+              "wordCount": 1345,
               "readTime": 4,
               "date": "2026-06-12",
-              "updated": "2026-06-12"
+              "updated": "2026-12-08"
             },
             {
               "title": "异常安全三等级",
@@ -1997,10 +1997,10 @@
               "title": "Lambda 递归：三种写法与类型擦除",
               "path": "cpp/practices/lambda_01.md",
               "order": 1,
-              "wordCount": 2534,
+              "wordCount": 2531,
               "readTime": 7,
               "date": "2026-08-03",
-              "updated": "2026-08-07"
+              "updated": "2026-12-08"
             },
             {
               "title": "对象池（Object Pool）：高频小对象的内存管理",
@@ -2033,19 +2033,19 @@
               "title": "`std::type_identity`：给模板推导踩刹车的工具",
               "path": "cpp/practices/type_identity_01.md",
               "order": 1,
-              "wordCount": 1483,
+              "wordCount": 1472,
               "readTime": 4,
               "date": "2026-08-07",
-              "updated": "2026-09-17"
+              "updated": "2026-12-08"
             },
             {
               "title": "POSIX 共享内存进阶：环形缓冲区（Ring Buffer）设计",
               "path": "cpp/practices/ipc_02.md",
               "order": 2,
-              "wordCount": 2449,
+              "wordCount": 2446,
               "readTime": 6,
               "date": "2026-06-15",
-              "updated": "2026-06-16"
+              "updated": "2026-12-08"
             }
           ]
         }
