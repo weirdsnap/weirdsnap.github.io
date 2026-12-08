@@ -1219,10 +1219,10 @@
               "title": "mutex",
               "path": "cpp/ch06/01.md",
               "order": 1,
-              "wordCount": 170,
-              "readTime": 1,
+              "wordCount": 1146,
+              "readTime": 3,
               "date": "2026-06-05",
-              "updated": "2026-11-05"
+              "updated": "2026-12-08"
             },
             {
               "title": "lock_guard",
