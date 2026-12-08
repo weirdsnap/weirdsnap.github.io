@@ -2106,10 +2106,10 @@
           "title": "异常处理：try-catch 的定位信息去哪了？",
           "path": "python2cpp/ch05.md",
           "order": 5,
-          "wordCount": 951,
+          "wordCount": 945,
           "readTime": 3,
           "date": "2026-06-25",
-          "updated": "2026-11-27"
+          "updated": "2026-12-08"
         }
       ],
       "subs": []
@@ -3384,19 +3384,19 @@
               "title": "一个数据包从手机出门要经过什么：NAT、转发与连接跟踪",
               "path": "backend/network/ch01.md",
               "order": 1,
-              "wordCount": 1448,
-              "readTime": 5,
+              "wordCount": 1430,
+              "readTime": 4,
               "date": "2026-11-17",
-              "updated": "2026-11-17"
+              "updated": "2026-12-08"
             },
             {
               "title": "代理为什么比直连慢：用户态转发与两段 TCP",
               "path": "backend/network/ch02.md",
               "order": 2,
-              "wordCount": 1426,
+              "wordCount": 1411,
               "readTime": 4,
               "date": "2026-11-17",
-              "updated": "2026-11-17"
+              "updated": "2026-12-08"
             },
             {
               "title": "透明代理的三种做法：REDIRECT、TPROXY 与 TUN",
@@ -3420,10 +3420,10 @@
               "title": "分流规则的执行模型：第一条命中与兜底",
               "path": "backend/network/ch05.md",
               "order": 5,
-              "wordCount": 1338,
+              "wordCount": 1330,
               "readTime": 4,
               "date": "2026-11-17",
-              "updated": "2026-11-17"
+              "updated": "2026-12-08"
             },
             {
               "title": "GEOSITE 和 GEOIP 匹配的到底是什么",
@@ -3438,10 +3438,10 @@
               "title": "硬件转发为什么没跑起来：NSS、ECM 和一块缺失的模块",
               "path": "backend/network/ch07.md",
               "order": 7,
-              "wordCount": 1722,
+              "wordCount": 1714,
               "readTime": 5,
               "date": "2026-11-17",
-              "updated": "2026-11-17"
+              "updated": "2026-12-08"
             },
             {
               "title": "PAC：把代理决策交给客户端",
@@ -3499,10 +3499,10 @@
               "title": "读指标的几个坑：分位数、load average、内存口径、PV/UV",
               "path": "backend/metrics/ch01.md",
               "order": 1,
-              "wordCount": 2310,
+              "wordCount": 2307,
               "readTime": 7,
               "date": "2026-11-27",
-              "updated": "2026-11-27"
+              "updated": "2026-12-08"
             }
           ]
         }
@@ -3525,7 +3525,7 @@
               "title": "从文字接龙到现代大语言模型",
               "path": "ai/models/ch01.md",
               "order": 1,
-              "wordCount": 2548,
+              "wordCount": 2546,
               "readTime": 8,
               "date": "2026-06-24",
               "updated": "2026-06-24"
@@ -3534,7 +3534,7 @@
               "title": "Transformer 详解：attention 到底在注意什么？",
               "path": "ai/models/ch02.md",
               "order": 2,
-              "wordCount": 3309,
+              "wordCount": 3299,
               "readTime": 10,
               "date": "2026-06-24",
               "updated": "2026-06-27"
@@ -3543,7 +3543,7 @@
               "title": "位置编码与长上下文窗口",
               "path": "ai/models/ch03.md",
               "order": 3,
-              "wordCount": 2308,
+              "wordCount": 2294,
               "readTime": 7,
               "date": "2026-07-03",
               "updated": "2026-07-03"
@@ -3596,7 +3596,7 @@
               "title": "LLM 推理的内存都去哪了？",
               "path": "ai/inference/ch01.md",
               "order": 1,
-              "wordCount": 2149,
+              "wordCount": 2144,
               "readTime": 6,
               "date": "2026-06-24",
               "updated": "2026-06-25"
@@ -3641,7 +3641,7 @@
               "title": "Flash Attention：一步步拆解",
               "path": "ai/inference/ch06.md",
               "order": 6,
-              "wordCount": 3091,
+              "wordCount": 3083,
               "readTime": 8,
               "date": "2026-06-25",
               "updated": "2026-06-29"
@@ -3713,7 +3713,7 @@
               "title": "推理服务的监控与性能调优",
               "path": "ai/inference/ch14.md",
               "order": 14,
-              "wordCount": 2131,
+              "wordCount": 2126,
               "readTime": 6,
               "date": "2026-07-03",
               "updated": "2026-07-07"
@@ -3730,7 +3730,7 @@
               "title": "RDMA：让 CPU 通信不再成为 AI 训练的瓶颈",
               "path": "ai/infrastructure/ch01.md",
               "order": 1,
-              "wordCount": 3052,
+              "wordCount": 3039,
               "readTime": 9,
               "date": "2026-06-24",
               "updated": "2026-07-07"
@@ -3739,7 +3739,7 @@
               "title": "InfiniBand 与 RoCEv2：两种 RDMA 网络实现",
               "path": "ai/infrastructure/ch02.md",
               "order": 2,
-              "wordCount": 2185,
+              "wordCount": 2170,
               "readTime": 6,
               "date": "2026-07-07",
               "updated": "2026-07-07"
@@ -3766,7 +3766,7 @@
               "title": "AI 数据中心网络架构",
               "path": "ai/infrastructure/ch05.md",
               "order": 5,
-              "wordCount": 2172,
+              "wordCount": 2171,
               "readTime": 6,
               "date": "2026-07-07",
               "updated": "2026-07-07"
@@ -3784,7 +3784,7 @@
               "title": "数据加载与预处理流水线",
               "path": "ai/infrastructure/ch07.md",
               "order": 7,
-              "wordCount": 1800,
+              "wordCount": 1797,
               "readTime": 5,
               "date": "2026-07-07",
               "updated": "2026-07-07"
@@ -3828,10 +3828,10 @@
               "title": "LangGraph 入门：用状态图搭建 Agent",
               "path": "ai/ai-agent/ch05.md",
               "order": 5,
-              "wordCount": 1200,
+              "wordCount": 1201,
               "readTime": 3,
               "date": "2026-08-05",
-              "updated": "2026-08-05"
+              "updated": "2026-12-08"
             },
             {
               "title": "RAG 检索的两种流派：BM25 与向量检索",
@@ -3899,10 +3899,10 @@
               "title": "01",
               "path": "frontend/vscode/01.md",
               "order": 1,
-              "wordCount": 566,
+              "wordCount": 564,
               "readTime": 2,
               "date": "2026-09-17",
-              "updated": "2026-09-17"
+              "updated": "2026-12-08"
             }
           ]
         },
