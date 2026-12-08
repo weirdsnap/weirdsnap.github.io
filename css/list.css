@@ -141,13 +141,6 @@
     color: var(--accent-warm);
 }
 
-.fresh-hint {
-    margin-top: 2em;
-    font-size: 0.8em;
-    color: var(--text-secondary);
-    text-align: center;
-}
-
 .empty {
     text-align: center;
     font-size: 1.2em;
