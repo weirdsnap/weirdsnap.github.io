@@ -63,6 +63,14 @@
 
 复查：R2 半（详见复查表 R2 行）。
 
+#### Q4 条件变量三问 —— 未答（讲题）
+
+`cv.wait(lk, pred)`：为什么必须 unique_lock、wait 期间锁经历什么、为什么要 predicate。
+
+- 判：不会，讲解。① `wait` 要在阻塞期间放锁、醒来再拿，`lock_guard` 没有 `unlock` 接口，只有 `unique_lock` 能进这个流程；② 锁的经历：原子地放锁并阻塞（放锁与挂起是一步，不会错过通知）→ 被唤醒后重新竞争拿锁 → 返回时锁在手里；③ predicate 版等价于 `while (!pred) wait(lk)`，防虚假唤醒（没有通知也可能返回），`if` 只查一次会在条件不成立时继续执行。
+- 讲题前发现 ch06/10 第一节只有代码没有解读，当次补写（三方分工、wait 的锁行为、unique_lock 原因），三问答案现已都在文章里。
+- 文章：ch06/10、ch06/03。
+
 #### Q3 relaxed 内存序护不住普通变量 —— 半
 
 `atomic<bool> ready`（relaxed）+ 普通 `int data`：t1 写 data 再 store，t2 等 ready 为 true 后读 data。可能打印什么、怎么定性、为什么护不住、最少改哪里。
