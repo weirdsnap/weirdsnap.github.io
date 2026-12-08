@@ -41,10 +41,11 @@
             <!-- 文章列表 -->
             <div v-if="showArticles" class="article-grid">
                 <div v-for="article in articles" :key="article.path" class="article-card" @click="goArticle(article)">
-                    <h3 class="article-title"><span v-if="article.pinned" class="pin-badge">置顶</span>{{ article.title }}</h3>
+                    <h3 class="article-title"><span v-if="article.pinned" class="pin-badge">置顶</span>{{ article.title }}<span v-if="article.fresh" class="fresh-badge" :class="article.fresh" :title="article.fresh === 'new' ? '近 7 天发布' : '近 7 天更新'">*</span></h3>
                     <span class="article-meta" v-if="article.readTime">预计阅读 {{ article.readTime }} 分钟</span>
                 </div>
             </div>
+            <p v-if="showArticles" class="fresh-hint"><span class="fresh-badge new">*</span> 近 7 天发布　<span class="fresh-badge updated">*</span> 近 7 天更新</p>
 
             <p v-if="!showSubs && !showArticles" class="empty">暂无内容</p>
         </div>

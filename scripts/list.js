@@ -33,9 +33,7 @@ Vue.createApp({
                     var sub = (cat.subs || []).find(function(s) { return s.id === self.subId; });
                     if (sub) {
                         self.pageTitle = sub.label;
-                        self.articles = (sub.articles || []).map(function(a) {
-                            return { ...a, readTime: a.readTime || 1 };
-                        });
+                        self.articles = self.decorate(sub.articles || []);
                         self.showArticles = true;
                         self.breadcrumb = [
                             { label: '首页', link: '../index.html' },
@@ -56,9 +54,7 @@ Vue.createApp({
                     self.subs = cat.subs;
                     self.showSubs = true;
                 } else {
-                    self.articles = (cat.articles || []).map(function(a) {
-                        return { ...a, readTime: a.readTime || 1 };
-                    });
+                    self.articles = self.decorate(cat.articles || []);
                     self.showArticles = true;
                 }
             })
@@ -68,6 +64,21 @@ Vue.createApp({
             });
     },
     methods: {
+        freshMark: function(a) {
+            var RECENT_MS = 7 * 24 * 3600 * 1000;  // 近 7 天
+            var now = Date.now();
+            var created = Date.parse(a.date || '');
+            var updated = Date.parse(a.updated || '');
+            if (!isNaN(created) && now - created < RECENT_MS) return 'new';
+            if (!isNaN(updated) && now - updated < RECENT_MS) return 'updated';
+            return '';
+        },
+        decorate: function(list) {
+            var self = this;
+            return list.map(function(a) {
+                return { ...a, readTime: a.readTime || 1, fresh: self.freshMark(a) };
+            });
+        },
         goArticle: function(article) {
             window.location.href = './blog.html?post=' + encodeURIComponent(article.path);
         },

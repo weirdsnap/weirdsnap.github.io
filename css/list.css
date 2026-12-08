@@ -127,6 +127,27 @@
     color: var(--text-secondary);
 }
 
+.fresh-badge {
+    margin-left: 0.35em;
+    font-weight: 700;
+    vertical-align: 0.15em;
+}
+
+.fresh-badge.new {
+    color: #c0392b;
+}
+
+.fresh-badge.updated {
+    color: var(--accent-warm);
+}
+
+.fresh-hint {
+    margin-top: 2em;
+    font-size: 0.8em;
+    color: var(--text-secondary);
+    text-align: center;
+}
+
 .empty {
     text-align: center;
     font-size: 1.2em;
