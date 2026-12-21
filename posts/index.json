@@ -1228,8 +1228,8 @@
               "title": "lock_guard",
               "path": "cpp/ch06/02.md",
               "order": 2,
-              "wordCount": 798,
-              "readTime": 2,
+              "wordCount": 884,
+              "readTime": 3,
               "date": "2026-06-05",
               "updated": "2026-12-19"
             },
@@ -1237,8 +1237,8 @@
               "title": "unique_lock",
               "path": "cpp/ch06/03.md",
               "order": 3,
-              "wordCount": 705,
-              "readTime": 2,
+              "wordCount": 1198,
+              "readTime": 4,
               "date": "2026-06-05",
               "updated": "2026-12-08"
             },
