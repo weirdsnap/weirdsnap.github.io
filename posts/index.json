@@ -1231,16 +1231,16 @@
               "wordCount": 884,
               "readTime": 3,
               "date": "2026-06-05",
-              "updated": "2026-12-19"
+              "updated": "2026-12-21"
             },
             {
               "title": "unique_lock",
               "path": "cpp/ch06/03.md",
               "order": 3,
-              "wordCount": 1198,
+              "wordCount": 1199,
               "readTime": 4,
               "date": "2026-06-05",
-              "updated": "2026-12-08"
+              "updated": "2026-12-21"
             },
             {
               "title": "三者选择策略",
